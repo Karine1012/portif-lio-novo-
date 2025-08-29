@@ -1,0 +1,71 @@
+*{
+    margin: 1;
+    padding: 1;
+    box-sizing: border-box;
+}
+h1{
+    font-size: 26px;
+    color: rgb(0, 0, 0);
+    background-color: rgb(155, 191, 247);
+   
+}
+.sub1{
+    font-size: 20px;
+    color: rgb(44, 25, 129);
+}
+
+.sub3{
+    font: 20px;
+    color: rgb(15, 40, 180);
+}
+
+*{font-size: 20px;
+    color: rgb(4, 10, 29);
+    background-color: rgb(218, 232, 248);
+ 
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 1rem; 
+    
+}
+.card{
+    background-color: #ffffff;
+    border-radius: 25px;
+    box-shadow: 0 2px 4px #00000038;
+    margin: 1rem;
+    padding: 0.3rem;
+    width: 12rem;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover{
+  transform: translateY(-10px);
+  box-shadow: 0 8px 16px #000;
+}
+.card i{
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.fa-html5{
+    color: rgb(240, 105, 9);
+}
+.fa-css3-alt{
+    color: rgb(9, 104, 167);
+}
+.fa-js{
+    color: rgb(247, 218, 55);
+}
+.fa-react{
+    color: rgb(0, 162, 255);
+}
+.fa-node{
+    color: rgb(63, 116, 10);
+}
+.fa-database{
+    color: rgb(45, 16, 73);
+}
